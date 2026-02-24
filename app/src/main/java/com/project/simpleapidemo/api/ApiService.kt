@@ -2,7 +2,6 @@ package com.project.simpleapidemo.api
 
 import com.project.simpleapidemo.model.MealDetailResponse
 import com.project.simpleapidemo.model.MealResponse
-import com.project.simpleapidemo.model.NewsResponse
 import retrofit2.Response
 import retrofit2.http.GET
 import retrofit2.http.Query
